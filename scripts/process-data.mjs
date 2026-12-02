@@ -862,7 +862,9 @@ for (const [id, op] of operators) {
   }
 
   // 5-b4. 모듈 (uniequip). 기본 장비(INITIAL)는 특성 설명이므로 제외하고 모듈 스토리가 있는 것만.
-  const equipIds = pick(byLocale(uniequip, 'charEquip', id)).value ?? [];
+  // 한국 서버에 아직 없는 CN 신규 모듈도 포함한다: 로케일별 목록을 합쳐 ko_KR 순서를 앞에 둔다.
+  const equipLists = byLocale(uniequip, 'charEquip', id);
+  const equipIds = [...new Set(LOCALES.flatMap((locale) => equipLists[locale] ?? []))];
   op.modules = equipIds
     .map((eid, i) => {
       const picked = pick(byLocale(uniequip, 'equipDict', eid));
