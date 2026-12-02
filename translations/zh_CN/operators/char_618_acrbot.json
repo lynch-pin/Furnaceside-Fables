@@ -1,0 +1,23 @@
+{
+ "id": "char_618_acrbot",
+ "name": "“레이지 아이언하이드”",
+ "appellation": "Rage Ironhide",
+ "description": "아군에게 치료받을 수 없다",
+ "itemUsage": "",
+ "itemDesc": "",
+ "obtainApproach": "",
+ "tags": [
+  "방어",
+  "생존"
+ ],
+ "records": [],
+ "operatorRecords": [],
+ "words": [],
+ "modules": [
+  {
+   "id": "uniequip_002_acrbot",
+   "name": "“레이지 아이언하이드” 증표",
+   "story": "“레이지 아이언하이드” 증표"
+  }
+ ]
+}
